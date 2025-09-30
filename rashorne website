@@ -1,0 +1,161 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cumberland County Project</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f8f9fa;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      background: #0055aa;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:focus, nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #003366;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin: 10px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #003366;
+      color: white;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header role="banner">
+    <h1>Cumberland County Project</h1>
+    <p>Exploring Cumberland County and My City</p>
+  </header>
+
+  <nav role="navigation" aria-label="Main Navigation">
+    <a href="#county">County Info</a>
+    <a href="#town">My City/Town</a>
+    <a href="#history">History</a>
+    <a href="#things">Things to Do</a>
+    <a href="#jobs">Jobs</a>
+  </nav>
+
+  <section id="county">
+    <h2>Statistics about Cumberland County</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Size:</strong> ~653 square miles</li>
+        <li><strong>Population:</strong> ~335,000 (2023 est.)</li>
+        <li><strong>Voting Districts:</strong> 9 districts across the county</li>
+        <li><strong>Fire/Emergency Services:</strong> Cumberland County Emergency Services provides fire, EMS, and 911 dispatch.</li>
+      </ul>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Cumberland_County_NC_Courthouse.JPG" 
+           alt="Cumberland County Courthouse building in Fayetteville, NC">
+    </div>
+  </section>
+
+  <section id="town">
+    <h2>About My City/Town: Fayetteville, NC</h2>
+    <div class="card">
+      <h3>Public Schools</h3>
+      <p>Cumberland County Schools operates over 80 schools, including elementary, middle, and high schools. Fayetteville has several magnet programs and specialty academies.</p>
+    </div>
+    <div class="card">
+      <h3>Public Transportation</h3>
+      <p>Fayetteville Area System of Transit (FAST) runs bus routes across the city, with accessible buses and discounted passes for students and seniors.</p>
+    </div>
+    <div class="card">
+      <h3>Parks and Public Spaces</h3>
+      <p>Fayetteville has many parks, including Cape Fear Botanical Garden, Lake Rim Park, and Festival Park, which hosts concerts and events.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Cape_Fear_Botanical_Garden.jpg" 
+           alt="View of the Cape Fear Botanical Garden in Fayetteville, NC">
+    </div>
+  </section>
+
+  <section id="history">
+    <h2>Historical Facts & Sites</h2>
+    <div class="card">
+      <p>Cumberland County was founded in 1754. Fayetteville is known as the site of the state convention that ratified the U.S. Constitution. Historic sites include the Market House, Airborne & Special Operations Museum, and Heritage Square.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Fayetteville_Market_House.jpg" 
+           alt="Historic Market House in Fayetteville, NC">
+    </div>
+  </section>
+
+  <section id="things">
+    <h2>Things to Do in the Area</h2>
+    <div class="card">
+      <ul>
+        <li>Airborne & Special Operations Museum</li>
+        <li>Explore Cape Fear River Trail</li>
+        <li>Visit Cape Fear Botanical Garden</li>
+        <li>Attend events at Segra Stadium (home of Fayetteville Woodpeckers baseball)</li>
+      </ul>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/Airborne_%26_Special_Operations_Museum.jpg" 
+           alt="Airborne & Special Operations Museum exterior in Fayetteville, NC">
+    </div>
+  </section>
+
+  <section id="jobs">
+    <h2>Common Jobs in the Area</h2>
+    <div class="card">
+      <p>Common industries in Cumberland County include:</p>
+      <ul>
+        <li>Military & Defense (Fort Liberty, formerly Fort Bragg)</li>
+        <li>Healthcare</li>
+        <li>Education</li>
+        <li>Retail & Service Industry</li>
+        <li>Transportation & Logistics</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer role="contentinfo">
+    <p>Created for Cumberland County Project | Accessible Design</p>
+  </footer>
+</body>
+</html>
+```
